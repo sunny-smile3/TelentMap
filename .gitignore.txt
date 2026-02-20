@@ -1,0 +1,9 @@
+# Ignorar pasta de uploads
+uploads/
+
+#Ignorar ficheiro da base de dados
+config/db.php
+
+#Ficheiros do sistema
+.DS_Store
+Thumbs.db
